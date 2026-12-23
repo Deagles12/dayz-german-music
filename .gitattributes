@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.paa binary
+*.p3d binary
+*.template binary

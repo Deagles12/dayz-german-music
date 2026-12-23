@@ -1,0 +1,25 @@
+# Only publish reviewed source paths. Local builds include private inputs.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CHANGELOG.md
+!/mod.cpp
+!/ServerFiles/
+!/ServerFiles/Classnames.txt
+!/ServerFiles/Tracklist.txt
+!/ServerFiles/TraderConfig.txt
+!/ServerFiles/types.xml
+!/tools/
+!/tools/*.py
+!/tools/Build-MusicPack.ps1
+!/tools/Admin.md
+!/tools/DDM_Cassette.template
+!/addons/
+!/addons/DDM_GMP_Pack/
+!/addons/DDM_GMP_Pack/config.cpp
+!/addons/DDM_GMP_Pack/$PBOPREFIX$
+!/addons/DDM_GMP_Pack/labels/
+!/addons/DDM_GMP_Pack/labels/DDM_GMP_Zen_Cassette_*_co.paa
+!/addons/DDM_GMP_Pack/models/
+!/addons/DDM_GMP_Pack/models/DDM_GMP_Zen_Cassette_*.p3d
