@@ -104,6 +104,8 @@ def build(tapes):
  xml=ET.Element('types');base=prefix+'Pack'
  for n,t in enumerate(tapes,1):
   ident=prefix+'Zen_Cassette_'+hashlib.sha256(t['name'].encode()).hexdigest()[:10].upper()
+  if prefix=='DDM_GMP_' and t['band']=='Fun Cassette' and t['name']!='Fun Cassette Vol. 1':
+   raise ValueError('Reserved cassette slot. Use a different group name for additional compilations.')
   classes.append(ident)
   sound='audio\\'+ident;tex='labels\\'+ident+'_co.paa'
   path=stage/(ident+'_co.paa')
@@ -153,7 +155,7 @@ def build(tapes):
  assert [e.attrib['name'] for e in ET.parse(srv/'types.xml').getroot()]==classes
  write(srv/'Classnames.txt','\n'.join(classes)+'\n')
  write(srv/'TraderConfig.txt','<Category> '+title+'\n'+''.join(c+', *, 5000, 2500\n' for c in classes))
- write(srv/'Tracklist.txt',title+'   /   1.0.0\n'+'\n'.join(tracks)+'\n')
+ write(srv/'Tracklist.txt',title+'   /   1.0.1\n'+'\n'.join(tracks)+'\n')
  with (mod.parent/(prefix+'Catalog.csv')).open('w',encoding='utf-8-sig',newline='') as f:
   w=csv.writer(f);w.writerow('class cassette track start seconds artist album title source bytes codec Hz LUFS gain_dB SHA256 PCM_SHA256 warnings tags'.split());w.writerows(allrows)
  config='\n'.join([f'class CfgPatches {{ class {base} {{ requiredVersion=0.1; requiredAddons[]={{"DZ_Data","ZenMusicBase"}}; }}; }};',
@@ -168,8 +170,10 @@ def build(tapes):
   for suffix in ('','_SoundShader','_SoundSet'):assert config.count('class '+c+suffix+' ')+config.count('class '+c+suffix+':')==1
  dst=mod/'Addons'/(pbo+'.pbo')
  pack(files,dst)
- write(mod/'mod.cpp',f'name="{title}";\nauthor="DDM";\nversion="1.0.0";\noverview="Zen Music | {len(classes)} Kassetten";\n')
- write(mod/'CHANGELOG.md',f'# 1.0.0\n\n{len(classes)} Kassetten · {len(allrows)} Titel · Zen Music · Central Economy · Dr_J0nes Trader\n')
+ write(mod/'mod.cpp',f'name="{title}";\nauthor="DDM";\nversion="1.0.1";\noverview="Zen Music | {len(classes)} Kassetten";\n')
+ if (prefix,pbo,mod.name)==('DDM_GMP_','ddm_german_music','@DDM_GermanMusicPack'):
+  write(mod/'meta.cpp','protocol = 1;\npublishedid = 3861569804;\nname = "DDM German Music Pack";\n')
+ write(mod/'CHANGELOG.md',f'# 1.0.1\n\n{len(classes)} Kassetten · {len(allrows)} Titel · Zen Music · Central Economy · Dr_J0nes Trader\n')
  candidates=defaultdict(list)
  for r in allrows:
   candidates[r[5].casefold(),re.sub(r'[^\w]','',r[7].casefold())].append((r[8],r[4]))

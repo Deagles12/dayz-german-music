@@ -1,14 +1,16 @@
 # DDM German Music Pack
 
-DayZ addon for [Zen's Music](https://steamcommunity.com/sharedfiles/filedetails/?id=3412251200). The 1.0.0 configuration defines 50 cassettes with 560 track listings. Each cassette has a short inventory name, a track list, a running time and separate artwork for sides A and B.
+DayZ addon for [Zen's Music](https://steamcommunity.com/sharedfiles/filedetails/?id=3412251200). The 1.0.1 configuration defines 49 cassettes with 554 track listings. Each cassette has a short inventory name, a track list, a running time and separate artwork for sides A and B.
 
 **Source only.** This repository contains no recordings, packed mods, signatures or signing keys. Cloning it does not install a playable music pack. Supply audio you have permission to use. The track list is metadata and grants no rights to any recording.
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861569804) · 1.0.1 removes one cassette and six recordings. Replace the server entries from the previous release. The other 49 class names and the signing key are unchanged. For a new Workshop item, use a unique folder, prefix and PBO name. Never reuse this project’s Workshop ID.
 
 ## Contents
 
 | Path | Purpose |
 | --- | --- |
-| [addons/DDM_GMP_Pack](addons/DDM_GMP_Pack) | Release configuration, PBO prefix, 50 P3D models and 50 PAA textures |
+| [addons/DDM_GMP_Pack](addons/DDM_GMP_Pack) | Release configuration, PBO prefix, 49 P3D models and 49 PAA textures |
 | [ServerFiles/Tracklist.txt](ServerFiles/Tracklist.txt) | Tracks, cassette classes and start times |
 | [ServerFiles](ServerFiles) | Class names, Central Economy types and optional Dr_J0nes Trader entries |
 | [tools](tools) | PowerShell build entry point, Python generators and reusable cassette mesh |

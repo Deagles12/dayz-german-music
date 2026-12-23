@@ -91,8 +91,8 @@ class DDM_GMP_Zen_Cassette_F2BB11B7F9: Zen_Cassette_Base {
  model="\DDM_GMP_Pack\models\DDM_GMP_Zen_Cassette_F2BB11B7F9.p3d";
 };
 class DDM_GMP_Zen_Cassette_31621981AE: Zen_Cassette_Base {
- scope=2; displayName="Die Ärzte Ab 18"; descriptionShort="Die Ärzte / Ab 18 / 7 Titel / 21:16 / Sie Kratzt, Sie Stinkt, Sie Klebt / Geschwisterliebe / Helmut K. / Claudia hat nen Schäferhund / Claudia II / Sweet Sweet Gwendoline / Schlaflied";
- isMusic=1; copyrighted=1; playSeconds=1277;
+ scope=2; displayName="Die Ärzte Ab 18"; descriptionShort="Die Ärzte / Ab 18 / 6 Titel / 17:01 / Sie Kratzt, Sie Stinkt, Sie Klebt / Helmut K. / Claudia hat nen Schäferhund / Claudia II / Sweet Sweet Gwendoline / Schlaflied";
+ isMusic=1; copyrighted=1; playSeconds=1022;
  model="\DDM_GMP_Pack\models\DDM_GMP_Zen_Cassette_31621981AE.p3d";
 };
 class DDM_GMP_Zen_Cassette_E4E8F1BDDF: Zen_Cassette_Base {
@@ -116,8 +116,8 @@ class DDM_GMP_Zen_Cassette_79133BFF80: Zen_Cassette_Base {
  model="\DDM_GMP_Pack\models\DDM_GMP_Zen_Cassette_79133BFF80.p3d";
 };
 class DDM_GMP_Zen_Cassette_AF7E269DA2: Zen_Cassette_Base {
- scope=2; displayName="Die Ärzte"; descriptionShort="Die Ärzte / 11 Titel / 41:48 / Wie am ersten Tag / Mysteryland / Sweet Sweet Gwendoline / Ist das Alles / Geschwisterliebe / Alleine in der Nacht / Jenseits von Eden / Wir werden Schön / Für Immer / Ich bin Reich / Zum Letzten Mal";
- isMusic=1; copyrighted=1; playSeconds=2509;
+ scope=2; displayName="Die Ärzte"; descriptionShort="Die Ärzte / 10 Titel / 37:37 / Wie am ersten Tag / Mysteryland / Sweet Sweet Gwendoline / Ist das Alles / Alleine in der Nacht / Jenseits von Eden / Wir werden Schön / Für Immer / Ich bin Reich / Zum Letzten Mal";
+ isMusic=1; copyrighted=1; playSeconds=2258;
  model="\DDM_GMP_Pack\models\DDM_GMP_Zen_Cassette_AF7E269DA2.p3d";
 };
 class DDM_GMP_Zen_Cassette_A48538DE80: Zen_Cassette_Base {
@@ -245,11 +245,6 @@ class DDM_GMP_Zen_Cassette_EE2BDA8394: Zen_Cassette_Base {
  isMusic=1; copyrighted=1; playSeconds=3547;
  model="\DDM_GMP_Pack\models\DDM_GMP_Zen_Cassette_EE2BDA8394.p3d";
 };
-class DDM_GMP_Zen_Cassette_EB169782CA: Zen_Cassette_Base {
- scope=2; displayName="Fun Cassette 2"; descriptionShort="Fun Cassette Vol. 2 / 4 Titel / 16:22 / Zillertaler Türkenjäger Da sprach der Neger / Zillertaler Türkenjäger Guten Morgen liebe Mohren / Zillertaler Türkenjäger Kanaken / Zillertaler Türkenjäger Türke Türke (was hast Du getan) (1)";
- isMusic=1; copyrighted=1; playSeconds=983;
- model="\DDM_GMP_Pack\models\DDM_GMP_Zen_Cassette_EB169782CA.p3d";
-};
 };
 class CfgSoundShaders { class Zen_Cassette_SoundShader_Base;
 class DDM_GMP_Zen_Cassette_505E92D2AE_SoundShader: Zen_Cassette_SoundShader_Base { samples[]={{"DDM_GMP_Pack\audio\DDM_GMP_Zen_Cassette_505E92D2AE",1}}; };
@@ -301,7 +296,6 @@ class DDM_GMP_Zen_Cassette_E0102A6683_SoundShader: Zen_Cassette_SoundShader_Base
 class DDM_GMP_Zen_Cassette_67026CAA14_SoundShader: Zen_Cassette_SoundShader_Base { samples[]={{"DDM_GMP_Pack\audio\DDM_GMP_Zen_Cassette_67026CAA14",1}}; };
 class DDM_GMP_Zen_Cassette_FB1CE48F0D_SoundShader: Zen_Cassette_SoundShader_Base { samples[]={{"DDM_GMP_Pack\audio\DDM_GMP_Zen_Cassette_FB1CE48F0D",1}}; };
 class DDM_GMP_Zen_Cassette_EE2BDA8394_SoundShader: Zen_Cassette_SoundShader_Base { samples[]={{"DDM_GMP_Pack\audio\DDM_GMP_Zen_Cassette_EE2BDA8394",1}}; };
-class DDM_GMP_Zen_Cassette_EB169782CA_SoundShader: Zen_Cassette_SoundShader_Base { samples[]={{"DDM_GMP_Pack\audio\DDM_GMP_Zen_Cassette_EB169782CA",1}}; };
 };
 class CfgSoundSets {
 class DDM_GMP_Zen_Cassette_505E92D2AE_SoundSet { soundShaders[]={"DDM_GMP_Zen_Cassette_505E92D2AE_SoundShader"}; };
@@ -353,5 +347,4 @@ class DDM_GMP_Zen_Cassette_E0102A6683_SoundSet { soundShaders[]={"DDM_GMP_Zen_Ca
 class DDM_GMP_Zen_Cassette_67026CAA14_SoundSet { soundShaders[]={"DDM_GMP_Zen_Cassette_67026CAA14_SoundShader"}; };
 class DDM_GMP_Zen_Cassette_FB1CE48F0D_SoundSet { soundShaders[]={"DDM_GMP_Zen_Cassette_FB1CE48F0D_SoundShader"}; };
 class DDM_GMP_Zen_Cassette_EE2BDA8394_SoundSet { soundShaders[]={"DDM_GMP_Zen_Cassette_EE2BDA8394_SoundShader"}; };
-class DDM_GMP_Zen_Cassette_EB169782CA_SoundSet { soundShaders[]={"DDM_GMP_Zen_Cassette_EB169782CA_SoundShader"}; };
 };

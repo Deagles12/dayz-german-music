@@ -88,7 +88,7 @@ def catalog(rows,limit):
    if total+song['seconds']>limit and parts[-1]:parts.append([]);total=0
    parts[-1].append(song);total+=song['seconds']
   for n,part in enumerate(parts,1):
-   name=band+(' — '+album if band!='Fun Cassette' else '')+(f' Vol. {n}' if len(parts)>1 else '')
+   name=band+(' — '+album if band!='Fun Cassette' else '')+(f' Vol. {n}' if len(parts)>1 or band=="Fun Cassette" else '')
    tapes.append(dict(name=name,band=band,album=album,songs=part))
  return tapes
 def encode(tape):
@@ -127,8 +127,25 @@ def encode(tape):
  info.write_text(json.dumps(data))
  print(tape['name'],peak,flush=True)
  return dict(tape,**data)
+# Exclude withdrawn recordings even if the source files are renamed.
+WITHDRAWN_PCM = {
+ 'SHA256=1b5eb754047baf5a53f02dd6a4bb6c628360e51fb31d4de5cf13b68f7ccf5196',
+ 'SHA256=1bbf648198aa7eff44bbb699996ddb60b4e7ca513b011fa41592d1d8d59f9adb',
+ 'SHA256=f234c0b9dfd0e41e7b9aa31a866318a7449df0f4adc219da98e220b2367e247d',
+ 'SHA256=a0d90b1e5c364c49df14640f7130f8969be0812f0f80762e5d15998f2cf7c60c',
+ 'SHA256=7618b7dd65e8b720e351784c72cab4c695a872251b6cc74659aa0b30df8b49f9',
+ 'SHA256=360c1caf7479e491e8e75a962ce584971341c3b3407f79728a0cd6e419bcc5a7',
+}
+def allowed_track(row):
+ import unicodedata
+ tags=row.get('format',{}).get('tags',{})
+ text=' '.join([row['path'],*(str(v) for k,v in tags.items() if k.lower() in ('artist','title','album_artist'))])
+ folded=unicodedata.normalize('NFKD',text.casefold()).encode('ascii','ignore').decode()
+ key=re.sub('[^a-z0-9]','',folded)
+ return row['pcm'] not in WITHDRAWN_PCM and not re.search(r'geschwisterliebe|zillertaler(tue?rkenjae?ger|trkenjger)',key)
+
 def convert(limit):
- tapes=catalog(scan(),limit)
+ tapes=catalog([r for r in scan() if allowed_track(r)],limit)
  with cf.ThreadPoolExecutor(6) as pool:result=list(pool.map(encode,tapes))
  (cache/('manifest-'+hashlib.sha256(str(root).encode()).hexdigest()[:12]+'.json')).write_text(json.dumps(result,ensure_ascii=False),encoding='utf8')
  return result

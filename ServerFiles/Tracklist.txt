@@ -1,4 +1,4 @@
-DDM German Music Pack   /   1.0.0
+DDM German Music Pack   /   1.0.1
 
 01   Böhse Onkelz — 20 Jahre – Live in Frankfurt Vol. 1   [57:17]
 DDM_GMP_Zen_Cassette_505E92D2AE
@@ -225,15 +225,14 @@ DDM_GMP_Zen_Cassette_F2BB11B7F9
 16   51:32   Die Ärzte — Der infant   (03:07)
 17   54:40   Die Ärzte — Grotesksong   (03:52)
 
-19   Die Ärzte — Ab 18   [21:16]
+19   Die Ärzte — Ab 18   [17:01]
 DDM_GMP_Zen_Cassette_31621981AE
 01   00:00   Die Ärzte — Sie Kratzt, Sie Stinkt, Sie Klebt   (02:35)
-02   02:35   Die Ärzte — Geschwisterliebe   (04:14)
-03   06:49   Die Ärzte — Helmut K.   (02:38)
-04   09:28   Die Ärzte — Claudia hat_nen Schäferhund   (02:02)
-05   11:30   Die Ärzte — Claudia II   (02:32)
-06   14:03   Die Ärzte — Sweet Sweet Gwendoline   (02:57)
-07   17:00   Die Ärzte — Schlaflied   (04:15)
+02   02:35   Die Ärzte — Helmut K.   (02:38)
+03   05:13   Die Ärzte — Claudia hat_nen Schäferhund   (02:02)
+04   07:16   Die Ärzte — Claudia II   (02:32)
+05   09:48   Die Ärzte — Sweet Sweet Gwendoline   (02:57)
+06   12:45   Die Ärzte — Schlaflied   (04:15)
 
 20   Die Ärzte — Das ist nicht die ganze Wahrheit   [43:17]
 DDM_GMP_Zen_Cassette_E4E8F1BDDF
@@ -293,19 +292,18 @@ DDM_GMP_Zen_Cassette_27BFEBE567
 DDM_GMP_Zen_Cassette_79133BFF80
 01   00:00   Die Ärzte — Wenn es Abend wird   (06:36)
 
-24   Die Ärzte — Die Ärzte   [41:48]
+24   Die Ärzte — Die Ärzte   [37:37]
 DDM_GMP_Zen_Cassette_AF7E269DA2
 01   00:00   Die Ärzte — Wie am ersten Tag   (03:41)
 02   03:41   Die Ärzte — Mysteryland   (04:02)
 03   07:43   Die Ärzte — Sweet Sweet Gwendoline   (02:50)
 04   10:34   Die Ärzte — Ist das Alles   (03:39)
-05   14:14   Die Ärzte — Geschwisterliebe   (04:11)
-06   18:25   Die Ärzte — Alleine in der Nacht   (02:47)
-07   21:13   Die Ärzte — Jenseits von Eden   (04:00)
-08   25:13   Die Ärzte — Wir werden Schön   (04:01)
-09   29:15   Die Ärzte — Für Immer   (03:46)
-10   33:02   Die Ärzte — Ich bin Reich   (04:22)
-11   37:24   Die Ärzte — Zum Letzten Mal   (04:24)
+05   14:14   Die Ärzte — Alleine in der Nacht   (02:47)
+06   17:01   Die Ärzte — Jenseits von Eden   (04:00)
+07   21:02   Die Ärzte — Wir werden Schön   (04:01)
+08   25:04   Die Ärzte — Für Immer   (03:46)
+09   28:51   Die Ärzte — Ich bin Reich   (04:22)
+10   33:13   Die Ärzte — Zum Letzten Mal   (04:24)
 
 25   Die Ärzte — Geräusch Vol. 1   [56:03]
 DDM_GMP_Zen_Cassette_A48538DE80
@@ -702,10 +700,3 @@ DDM_GMP_Zen_Cassette_EE2BDA8394
 14   50:29   Unbekannt — triggerhappy   (03:41)
 15   54:10   Wayzero — Wer nichts gelernt hat, geht zu den Grünen   (02:08)
 16   56:18   Unbekannt — wer nichts gelernt hat geht zu den Grünen long.ver   (02:47)
-
-50   Fun Cassette Vol. 2   [16:22]
-DDM_GMP_Zen_Cassette_EB169782CA
-01   00:00   Zillertaler Türkenjäger — Da sprach der Neger   (02:52)
-02   02:52   Zillertaler Türkenjäger — Guten Morgen liebe Mohren   (02:45)
-03   05:37   Zillertaler Türkenjäger — Kanaken   (02:47)
-04   08:25   Zillertaler Türkenjäger — Türke Türke (was hast Du getan) (1)   (07:56)
